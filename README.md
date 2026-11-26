@@ -2,7 +2,7 @@
 
 Secure Networking is available via the [Creator Companion](https://vcc.docs.vrchat.com/) as a VPM package!
 
-### [⬇️ VPM / Creator Companion Listing](https://vpm.drblackrat.xyz)
+### [⬇️ VPM / Creator Companion Listing](https://vpm.rozenix.com)
 
 For Standalone Unity I also provide a Unity Package with every release.
 
@@ -10,7 +10,7 @@ For Standalone Unity I also provide a Unity Package with every release.
 
 If you have questions / need help feel free to join the support Discord!
 
-#### [DrBlackRat Creations Discord](https://discord.drblackrat.xyz)
+#### [Rozenix Creations Discord](https://discord.rozenix.com)
 
 # What is Secure Networking?
 
@@ -90,10 +90,10 @@ If multiple updates are sent, newer data can replace older data that has not bee
 
 # Credits
 
-#### This Asset was made by DrBlackRat:
+#### This Asset was made by Rozenix:
 
-https://drblackrat.xyz
+https://rozenix.com
 
 #### If you like this, feel free to support me on Ko-fi!
 
-https://ko-fi.com/drblackrat
+https://ko-fi.com/rozenix
